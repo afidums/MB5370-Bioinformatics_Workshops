@@ -158,6 +158,13 @@ contig_sum
 prop <- contig_sum/total_len
 prop
 #proportion of the reference sequence is 12.3% 
+
+#Step 4. Binning
+#changing to metabat folder to do binning - in the terminal 
+ # cd ~/mb5370-workshops/metabat
+#preparing an input file to summarise depth info for all contigs - input file is named depths.txt 
+ # cat ../flye_metagenome/mock/assembly_info.txt  | grep -v '#' | awk '{OFS="\t";print $1,$3}' > depths.txt 
+
 ```
 
 
